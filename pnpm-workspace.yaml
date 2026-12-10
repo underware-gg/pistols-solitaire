@@ -6,6 +6,9 @@ packages:
 # resolution fails rather than installing a newer version, and a frozen install
 # fails if the lockfile contains one.
 minimumReleaseAge: 10080
+# Our own packages are published by us: install new versions immediately.
+minimumReleaseAgeExclude:
+  - "@underware/*"
 
 # Which dependencies may run install scripts. pnpm 11 replaced the `onlyBuiltDependencies` list
 # with this map, and an unlisted package that *has* a script is "unreviewed" — it fails the install
