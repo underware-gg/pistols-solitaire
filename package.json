@@ -20,8 +20,8 @@
     "format": "biome check --write client"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.5",
-    "turbo": "^2.10.7"
+    "@biomejs/biome": "^2.6.10",
+    "turbo": "^2.11.13"
   },
   "packageManager": "pnpm@11.20.0",
   "engines": {
