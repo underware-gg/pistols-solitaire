@@ -60,7 +60,7 @@ export function DeckCardsPage({ className }: { className?: string }) {
           <p className="text-ps-text/60 text-sm">
             {deck.game} · {deck.cardIds.length} cards
             {DECK_NOTES[deck.slug] && ` · (${DECK_NOTES[deck.slug]})`}
-           </p>
+          </p>
         </div>
       </div>
 
