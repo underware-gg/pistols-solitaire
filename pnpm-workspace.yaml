@@ -29,6 +29,8 @@ allowBuilds:
   esbuild: false
   # An optional native accelerator for cbor-x (via the Dojo/Torii client), which falls back to JS.
   cbor-extract: false
+  # Same for msgpackr (via the Dojo/Torii client): optional native accelerator, falls back to JS.
+  msgpackr-extract: false
   # `postinstall` prints a donation banner.
   es5-ext: false
   # `postinstall` phones home for a version check.
@@ -91,9 +93,6 @@ catalog:
   "@starknet-io/get-starknet-wallet-standard": 5.0.0
   "@cartridge/controller": 0.14.2
   "@cartridge/connector": 0.14.2
-  # Not ours: `@underware/pistols-sdk/pistols/config` imports `mainnet`/`sepolia` from it. Plain
-  # chain data with no peers; drop it once the SDK moves to `@starknet-start/chains`.
-  "@starknet-react/chains": ^5.0.3
 
   #--------------------------------
   # dojo.js
@@ -110,7 +109,7 @@ catalog:
   # Manifests, chain config, tokens and starknet utils for every Pistols game.
   # Source: /Users/roger/Dev/Realms/pistols/sdk
   #
-  "@underware/pistols-sdk": ^1.3.12
+  "@underware/pistols-sdk": ^1.4.1
 
   #--------------------------------
   # torii deployment — `contracts.json`

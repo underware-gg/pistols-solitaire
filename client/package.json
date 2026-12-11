@@ -23,7 +23,6 @@
     "@dojoengine/torii-client": "catalog:",
     "@react-three/drei": "catalog:",
     "@react-three/fiber": "catalog:",
-    "@starknet-react/chains": "catalog:",
     "@starknet-io/get-starknet-core": "catalog:",
     "@starknet-io/get-starknet-modal": "catalog:",
     "@starknet-io/get-starknet-wallet-standard": "catalog:",
